@@ -56,18 +56,18 @@
     "devDependencies": {
         "@commitlint/cli": "^21.2.4",
         "@commitlint/config-conventional": "^21.2.4",
-        "@kristijorgji/eslint-config-typescript": "^1.2.3",
-        "@types/node": "^26.6.7",
-        "@vitest/coverage-v8": "^5.1.1",
-        "eslint": "^10.15.0",
+        "@kristijorgji/eslint-config-typescript": "^2.0.0",
+        "@types/node": "^26.6.11",
+        "@vitest/coverage-v8": "^5.1.2",
+        "eslint": "^10.16.0",
         "husky": "^9.1.7",
         "lint-staged": "^17.6.2",
         "prettier": "^3.10.1",
         "rimraf": "^6.1.4",
-        "tsc-alias": "^1.9.10",
+        "tsc-alias": "^1.9.12",
         "tsx": "^4.23.15",
         "typescript": "^6.0.3",
-        "vitest": "^5.1.1"
+        "vitest": "^5.1.2"
     },
     "packageManager": "pnpm@9.15.4"
 }
